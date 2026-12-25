@@ -14,6 +14,10 @@ Wi-Fi / LAN diagnostics app for the M5Stack StopWatch (C152): scans visible netw
 
 Uses the watch's built-in Wi-Fi (2.4 GHz).
 
+## Screenshots
+
+<img src="screenshots/wifitest.png" width="230" alt="Wi-Fi Link: SSID, signal, IP, gateway, DNS">
+
 ## What is in this repo
 
 ```
