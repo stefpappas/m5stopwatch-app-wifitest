@@ -1,5 +1,10 @@
 # m5stopwatch-app-wifitest — M5Stack StopWatch app
 
+**Website:** https://m5stopwatch-apps.web.app/apps/wifitest · **GitHub Pages mirror:** https://stefpappas.github.io/m5stopwatch-apps-site/apps/wifitest.html
+
+See all seven apps, screenshots and articles: https://m5stopwatch-apps.web.app — source of the site: https://github.com/stefpappas/m5stopwatch-apps-site
+
+
 Wi-Fi / LAN diagnostics app for the M5Stack StopWatch (C152): scans visible networks with signal strength, vendor lookup from the IEEE OUI table, and LAN info to test your own network.
 
 **Device:** M5Stack StopWatch C152 (ESP32-S3R8, 16 MB flash, 8 MB PSRAM, 466x466 AMOLED, BMI270 IMU, CST820 touch, ES8311 codec + mic, Wi-Fi/BLE).
