@@ -63,3 +63,9 @@ Bundled third-party libraries and their licenses: see `THIRD_PARTY_NOTICES.md` (
 ## License
 
 MIT — see [LICENSE](LICENSE) (Copyright (c) 2026 stefpappas and M5Stack Technology CO LTD).
+
+## Support the project
+
+- ♥ **GitHub Sponsors:** https://github.com/sponsors/stefpappas
+- ☕ **Ko-fi:** see the sponsor buttons on the website
+- **Parts used / affiliate links:** https://m5stopwatch-apps.web.app/apps/wifitest (buying through them supports development at no extra cost)
